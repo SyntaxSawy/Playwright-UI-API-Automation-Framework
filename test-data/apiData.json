@@ -1,0 +1,22 @@
+{
+  "baseURL": "https://jsonplaceholder.typicode.com",
+  "endpoints": {
+    "posts": "/posts",
+    "singlePost": "/posts/1"
+  },
+  "testData": {
+    "newPost": {
+      "title": "Software Testing Project",
+      "body": "Learning API Automation with Playwright",
+      "userId": 1
+    },
+    "updatedPost": {
+      "title": "Updated Software Testing Project",
+      "body": "Testing PUT request",
+      "userId": 1
+    },
+    "patchedPost": {
+      "title": "Patched Project Title"
+    }
+  }
+}

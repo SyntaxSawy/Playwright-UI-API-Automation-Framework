@@ -1,0 +1,18 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<api>
+    <baseURL>https://jsonplaceholder.typicode.com</baseURL>
+
+    <endpoints>
+        <posts>/posts</posts>
+        <singlePost>/posts/1</singlePost>
+    </endpoints>
+
+    <expectedResults>
+        <getStatus>200</getStatus>
+        <postStatus>201</postStatus>
+        <putStatus>200</putStatus>
+        <patchStatus>200</patchStatus>
+        <deleteStatus>200</deleteStatus>
+    </expectedResults>
+</api>
